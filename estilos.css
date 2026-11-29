@@ -134,8 +134,7 @@ a {
 }
 
 a:hover {
-  color: var(--color-acento-hover);
-  text-decoration: underline;
+  text-decoration: none;
 }
 
 a:focus {
@@ -854,28 +853,49 @@ strong {
 .formacion-lista {
   display: flex;
   flex-direction: column;
-  gap: var(--espaciado-xl);
-  margin-top: var(--espaciado-2xl);
+  gap: 0;
+  margin-top: var(--espaciado-xl);
 }
 
 .formacion-item {
-  padding: var(--espaciado-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaciado-xs);
+  padding: var(--espaciado-md) var(--espaciado-sm);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
   transition: all var(--transicion-normal);
 }
 
+.formacion-item:last-child {
+  border-bottom: none;
+}
+
 .formacion-item:hover {
-  padding-left: calc(var(--espaciado-lg) + 4px);
+  padding-left: calc(var(--espaciado-sm) + 4px);
 }
 
 .formacion-item h3 {
-  margin-bottom: var(--espaciado-sm);
+  margin-bottom: 0;
   font-size: 18px;
 }
 
 .formacion-institucion {
   color: var(--color-texto-claro);
-  font-size: 14px;
+  font-size: 15px;
   margin-bottom: 0;
+}
+
+@media (min-width: 768px) {
+  .formacion-item {
+    flex-direction: row;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: var(--espaciado-xl);
+  }
+
+  .formacion-institucion {
+    text-align: right;
+  }
 }
 
 .formacion-estado {
@@ -949,7 +969,7 @@ strong {
   margin-bottom: var(--espaciado-2xl);
 }
 
-@media (min-width: 640px) {
+@media (min-width: 900px) {
   .contacto-opciones {
     grid-template-columns: repeat(3, 1fr);
   }
@@ -980,8 +1000,20 @@ strong {
 }
 
 .contacto-icono {
-  font-size: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
   flex-shrink: 0;
+  border-radius: var(--radio-lg);
+  background: var(--color-acento);
+  color: white;
+}
+
+.contacto-icono svg {
+  width: 24px;
+  height: 24px;
 }
 
 .contacto-texto {
@@ -989,27 +1021,29 @@ strong {
   flex-direction: column;
   gap: var(--espaciado-xs);
   text-align: left;
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 .contacto-titulo {
   font-weight: var(--fuente-peso-medium);
-  font-size: 16px;
+  font-size: 20px;
 }
 
 .contacto-valor {
-  font-size: 14px;
+  font-size: 17px;
   color: rgba(255, 255, 255, 0.75);
 }
 
 .btn-contacto {
-  display: block;
+  display: flex;
   margin: var(--espaciado-2xl) auto;
   width: 100%;
 }
 
 @media (min-width: 640px) {
   .btn-contacto {
-    width: auto;
+    width: fit-content;
   }
 }
 
@@ -1145,10 +1179,6 @@ strong {
   
   .contacto-btn {
     padding: var(--espaciado-lg);
-  }
-  
-  .contacto-icono {
-    font-size: 24px;
   }
 }
 
