@@ -54,7 +54,7 @@ ORG:GrupoITECH
 TITLE:CEO
 TEL;TYPE=cell:+34627355297
 EMAIL:jgonzalez@grupoitech.com
-URL:https://josegonzalez.lovable.app
+URL:https://jgonzalez.grupoitech.com
 END:VCARD`;
 
   // Crear blob y descargarlo
