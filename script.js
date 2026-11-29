@@ -47,26 +47,32 @@ document.addEventListener('DOMContentLoaded', () => {
 
 // Guardar contacto en el móvil
 function guardarContacto() {
-  const vcard = `BEGIN:VCARD
-VERSION:3.0
-FN:José González Camacho
-ORG:GrupoITECH
-TITLE:CEO
-TEL;TYPE=cell:+34627355297
-EMAIL:jgonzalez@grupoitech.com
-URL:https://jgonzalez.grupoitech.com
-END:VCARD`;
+  // CHARSET=UTF-8 en los campos con tildes y saltos CRLF: así Outlook y
+  // Contactos de Windows no muestran caracteres rotos en el ordenador.
+  const lineas = [
+    'BEGIN:VCARD',
+    'VERSION:3.0',
+    'N;CHARSET=UTF-8:González Camacho;José;;;',
+    'FN;CHARSET=UTF-8:José González Camacho',
+    'ORG;CHARSET=UTF-8:GrupoITECH',
+    'TITLE;CHARSET=UTF-8:CEO',
+    'TEL;TYPE=CELL,VOICE:+34627355297',
+    'EMAIL;TYPE=INTERNET,WORK:jgonzalez@grupoitech.com',
+    'URL:https://jgonzalez.grupoitech.com',
+    'END:VCARD'
+  ];
+  const vcard = lineas.join('\r\n') + '\r\n';
 
   // Crear blob y descargarlo
-  const blob = new Blob([vcard], { type: 'text/vcard' });
+  const blob = new Blob([vcard], { type: 'text/vcard;charset=utf-8' });
   const url = window.URL.createObjectURL(blob);
   const a = document.createElement('a');
   a.href = url;
   a.download = 'jose-gonzalez-camacho.vcf';
   document.body.appendChild(a);
   a.click();
-  window.URL.revokeObjectURL(url);
   document.body.removeChild(a);
+  setTimeout(() => window.URL.revokeObjectURL(url), 1000);
 }
 
 // Enviar formulario por WhatsApp
