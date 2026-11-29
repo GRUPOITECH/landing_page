@@ -1,74 +1,288 @@
 <!doctype html>
 <html lang="es">
   <head>
-    <title>José González Camacho — Emprendedor y desarrollador</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CEO de GrupoITECH. Tecnología para empresas y particulares: informática, TPV, redes, alarmas y videovigilancia. Contacta conmigo por WhatsApp o teléfono.">
+    <meta name="author" content="José González Camacho">
+    <meta name="theme-color" content="#1a1a2e">
+    <meta property="og:title" content="José González Camacho | Solucionador de problemas">
+    <meta property="og:description" content="CEO de GrupoITECH. Tecnología para empresas y particulares: informática, TPV, redes, alarmas y videovigilancia.">
+    <meta property="og:type" content="website">
+    
+    <title>José González Camacho | Solucionador de problemas</title>
     <link rel="stylesheet" href="estilos.css">
   </head>
   <body>
-    <header>
-      <nav>
-        <ul>
-          <li><a href="#presentacion">Inicio</a></li>
-          <li><a href="#habilidades">Habilidades</a></li>
-          <li><a href="#formacion">Formación</a></li>
-          <li><a href="#actividades">Actividades</a></li>
-          <li><a href="#contacto">Contacto</a></li>
-        </ul>
-      </nav>
+    <!-- Header y Navegación -->
+    <header class="header" role="banner">
+      <div class="header-contenedor">
+        <div class="logo">
+          <span class="logo-initials">JG</span>
+          <span class="logo-text">José González Camacho</span>
+        </div>
+        
+        <nav class="nav" role="navigation" aria-label="Navegación principal">
+          <button class="nav-toggle" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="nav-menu">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+          
+          <ul id="nav-menu" class="nav-menu">
+            <li><a href="#inicio" class="nav-link">Inicio</a></li>
+            <li><a href="#sobre-mi" class="nav-link">Sobre mí</a></li>
+            <li><a href="#habilidades" class="nav-link">Habilidades</a></li>
+            <li><a href="#servicios" class="nav-link">Servicios</a></li>
+            <li><a href="#formacion" class="nav-link">Formación</a></li>
+            <li><a href="#contacto" class="nav-link">Contacto</a></li>
+          </ul>
+        </nav>
+      </div>
     </header>
 
     <main>
-      <section id="presentacion">
-        <h1>José González Camacho</h1>
-        <p>Emprendedor con formación en programación, marketing digital, ventas y finanzas.</p>
+      <!-- Sección Hero -->
+      <section id="inicio" class="hero" aria-labelledby="hero-title">
+        <div class="contenedor">
+          <h1 id="hero-title">José González Camacho</h1>
+          <p class="hero-subtitle">Solucionador de problemas</p>
+          <p class="hero-description">Tecnología para empresas y particulares: informática, TPV, redes y seguridad.</p>
+          
+          <div class="hero-buttons">
+            <a href="tel:+34627355297" class="btn btn-primary" aria-label="Llamar a José González">
+              <span>Llamar</span>
+            </a>
+            <a href="https://wa.me/34627355297?text=Hola%20José%2C%20" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" aria-label="Enviar mensaje por WhatsApp">
+              <span>WhatsApp</span>
+            </a>
+            <a href="#servicios" class="btn btn-outline">
+              <span>Ver servicios</span>
+            </a>
+          </div>
+          
+          <div class="hero-contact" aria-label="Información de contacto">
+            <p>+34 627 355 297 · jgonzalez@grupoitech.com</p>
+          </div>
+        </div>
       </section>
 
-      <section id="habilidades">
-        <h2>Habilidades</h2>
-        <ul>
-          <li><strong>Desarrollo:</strong> aplicaciones informáticas · apps móviles · desarrollo con IA</li>
-          <li><strong>Marketing digital:</strong> branding · captación de leads · conversión · fidelización</li>
-          <li><strong>Ventas:</strong> negociación · pitching · social selling</li>
-          <li><strong>Negocio y finanzas:</strong> estrategia · emprendimiento · contabilidad · inversiones</li>
-        </ul>
+      <!-- Sección Sobre mí -->
+      <section id="sobre-mi" class="seccion" aria-labelledby="sobre-titulo">
+        <div class="contenedor">
+          <div class="seccion-numero">01</div>
+          <h2 id="sobre-titulo" class="seccion-titulo">Cercanía y soluciones a medida</h2>
+          
+          <div class="contenido-sobre">
+            <p>Soy <strong>CEO de GrupoITECH</strong> y me dedico a resolver problemas tecnológicos de empresas y particulares.</p>
+            <p>Emprendedor con formación en programación, marketing digital, ventas y finanzas. Escucho lo que necesitas, te explico las opciones sin tecnicismos y busco la solución que mejor encaja contigo. Trato cercano y soluciones a medida.</p>
+          </div>
+        </div>
       </section>
 
-      <section id="formacion">
-        <h2>Formación</h2>
-        <ul>
-          <li>AI Maker, máster en desarrollo de apps con IA, thePower — En curso</li>
-          <li>PowerSales, thePower (2025)</li>
-          <li>ThePowerMBA &amp; Marketing Digital, thePower (2025)</li>
-          <li>Contabilidad: resultados, inversiones y financiación, Femxa (2020)</li>
-          <li>Introducción a la Inversión Bursátil, Universitat Politècnica de València / edX (2020)</li>
-          <li>Desarrollo de Apps Móviles, Universidad Complutense y Google (2017)</li>
-          <li>Técnico Superior en Desarrollo de Aplicaciones Informáticas (2009)</li>
-        </ul>
+      <!-- Sección Habilidades -->
+      <section id="habilidades" class="seccion seccion-habilidades" aria-labelledby="habilidades-titulo">
+        <div class="contenedor">
+          <div class="seccion-numero">02</div>
+          <h2 id="habilidades-titulo" class="seccion-titulo">Lo que aporto</h2>
+          
+          <div class="habilidades-grid">
+            <div class="habilidad-card">
+              <h3>Desarrollo</h3>
+              <ul>
+                <li>Aplicaciones informáticas</li>
+                <li>Apps móviles</li>
+                <li>Desarrollo con IA</li>
+              </ul>
+            </div>
+            
+            <div class="habilidad-card">
+              <h3>Marketing digital</h3>
+              <ul>
+                <li>Branding</li>
+                <li>Captación de leads</li>
+                <li>Conversión</li>
+                <li>Fidelización</li>
+              </ul>
+            </div>
+            
+            <div class="habilidad-card">
+              <h3>Ventas</h3>
+              <ul>
+                <li>Negociación</li>
+                <li>Pitching</li>
+                <li>Social selling</li>
+              </ul>
+            </div>
+            
+            <div class="habilidad-card">
+              <h3>Negocio y finanzas</h3>
+              <ul>
+                <li>Estrategia</li>
+                <li>Emprendimiento</li>
+                <li>Contabilidad</li>
+                <li>Inversiones</li>
+              </ul>
+            </div>
+          </div>
+        </div>
       </section>
 
-      <section id="actividades">
-        <h2>Actividades</h2>
-        <ul>
-          <li>Venta y reparación de ordenadores</li>
-          <li>Venta y alquiler de TPVs para comercios y bares</li>
-          <li>Instalación de sistemas de videovigilancia y alarmas</li>
-          <li>Comercial de internet con PTV</li>
-          <li>Comercial de alarmas con 3D Seguridad</li>
-          <li>Asesor ahorro energético</li>
-        </ul>
+      <!-- Sección Servicios -->
+      <section id="servicios" class="seccion" aria-labelledby="servicios-titulo">
+        <div class="contenedor">
+          <div class="seccion-numero">03</div>
+          <h2 id="servicios-titulo" class="seccion-titulo">¿En qué te puedo ayudar?</h2>
+          
+          <div class="servicios-grid">
+            <div class="servicio-card">
+              <h3>Venta y reparación de ordenadores</h3>
+              <p>Ordenadores y portátiles nuevos y reacondicionados. Diagnóstico, reparación y puesta a punto.</p>
+            </div>
+            
+            <div class="servicio-card">
+              <h3>Venta y alquiler de TPVs</h3>
+              <p>Terminales punto de venta para comercio y hostelería, con instalación, soporte y mantenimiento.</p>
+            </div>
+            
+            <div class="servicio-card">
+              <h3>Instalación de redes</h3>
+              <p>Redes cableadas y WiFi estables y seguras para tu negocio o tu hogar.</p>
+            </div>
+            
+            <div class="servicio-card">
+              <h3>Alarmas y videovigilancia</h3>
+              <p>Instalación de alarmas sin cuotas y cámaras con acceso desde el móvil.</p>
+            </div>
+          </div>
+          
+          <div class="servicios-extra">
+            <p><strong>También trabajo como</strong></p>
+            <ul>
+              <li>Comercial de internet con PTV</li>
+              <li>Comercial de alarmas con 3D Seguridad</li>
+              <li>Asesor de ahorro energético</li>
+            </ul>
+          </div>
+        </div>
       </section>
 
-      <section id="contacto">
-        <h2>Contacto</h2>
-        <ul>
-          <li><a href="http://www.linkedin.com/in/josegonzalezcamacho">Perfil de LinkedIn de José González Camacho</a></li>
-          <li><a href="mailto:jgonzalez@grupoitech.com">jgonzalez@grupoitech.com</a></li>
-        </ul>
+      <!-- Sección Formación -->
+      <section id="formacion" class="seccion" aria-labelledby="formacion-titulo">
+        <div class="contenedor">
+          <div class="seccion-numero">04</div>
+          <h2 id="formacion-titulo" class="seccion-titulo">Aprendiendo siempre</h2>
+          
+          <div class="formacion-lista">
+            <div class="formacion-item">
+              <h3>AI Maker, máster en desarrollo de apps con IA</h3>
+              <p class="formacion-institucion">thePower <span class="formacion-estado">En curso</span></p>
+            </div>
+            
+            <div class="formacion-item">
+              <h3>PowerSales</h3>
+              <p class="formacion-institucion">thePower <span class="formacion-ano">2025</span></p>
+            </div>
+            
+            <div class="formacion-item">
+              <h3>ThePowerMBA & Marketing Digital</h3>
+              <p class="formacion-institucion">thePower <span class="formacion-ano">2025</span></p>
+            </div>
+            
+            <div class="formacion-item">
+              <h3>Contabilidad: resultados, inversiones y financiación</h3>
+              <p class="formacion-institucion">Femxa <span class="formacion-ano">2020</span></p>
+            </div>
+            
+            <div class="formacion-item">
+              <h3>Introducción a la Inversión Bursátil</h3>
+              <p class="formacion-institucion">Universitat Politècnica de València / edX <span class="formacion-ano">2020</span></p>
+            </div>
+            
+            <div class="formacion-item">
+              <h3>Desarrollo de Apps Móviles</h3>
+              <p class="formacion-institucion">Universidad Complutense y Google <span class="formacion-ano">2017</span></p>
+            </div>
+            
+            <div class="formacion-item">
+              <h3>Técnico Superior en Desarrollo de Aplicaciones Informáticas</h3>
+              <p class="formacion-institucion"><span class="formacion-ano">2009</span></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sección Contacto -->
+      <section id="contacto" class="seccion seccion-contacto" aria-labelledby="contacto-titulo">
+        <div class="contenedor">
+          <div class="seccion-numero">05</div>
+          <h2 id="contacto-titulo" class="seccion-titulo">Hablemos de tu problema</h2>
+          <p class="contacto-descripcion">Llámame, escríbeme o déjame un mensaje. Te respondo lo antes posible.</p>
+          
+          <div class="contacto-opciones">
+            <a href="tel:+34627355297" class="contacto-btn" aria-label="Llamar a José González">
+              <span class="contacto-icono">📞</span>
+              <span class="contacto-texto">
+                <span class="contacto-titulo">Llamar</span>
+                <span class="contacto-valor">+34 627 355 297</span>
+              </span>
+            </a>
+            
+            <a href="https://wa.me/34627355297?text=Hola%20José%2C%20" class="contacto-btn" target="_blank" rel="noopener noreferrer" aria-label="Enviar mensaje por WhatsApp">
+              <span class="contacto-icono">💬</span>
+              <span class="contacto-texto">
+                <span class="contacto-titulo">WhatsApp</span>
+                <span class="contacto-valor">+34 627 355 297</span>
+              </span>
+            </a>
+            
+            <a href="mailto:jgonzalez@grupoitech.com" class="contacto-btn" aria-label="Enviar email a José González">
+              <span class="contacto-icono">✉️</span>
+              <span class="contacto-texto">
+                <span class="contacto-titulo">Email</span>
+                <span class="contacto-valor">jgonzalez@grupoitech.com</span>
+              </span>
+            </a>
+          </div>
+
+          <button class="btn btn-primary btn-contacto" id="guardar-contacto" aria-label="Guardar contacto en el móvil">
+            Guardar contacto en el móvil
+          </button>
+
+          <div class="formulario-contacto">
+            <form id="form-contacto" method="GET" action="https://wa.me/34627355297">
+              <div class="form-grupo">
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required aria-required="true">
+              </div>
+              
+              <div class="form-grupo">
+                <label for="contacto-entrada">Email o teléfono</label>
+                <input type="text" id="contacto-entrada" name="contacto" placeholder="Email o teléfono" required aria-required="true">
+              </div>
+              
+              <div class="form-grupo">
+                <label for="mensaje">Mensaje</label>
+                <textarea id="mensaje" name="text" placeholder="Cuéntame tu problema" rows="4" required aria-required="true"></textarea>
+              </div>
+              
+              <button type="submit" class="btn btn-primary btn-enviar">
+                Enviar por WhatsApp
+              </button>
+            </form>
+          </div>
+        </div>
       </section>
     </main>
 
-    <footer>
-      <p>&copy; 2026 José González Camacho</p>
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+      <div class="contenedor">
+        <p class="footer-copyright">&copy; 2026 José González Camacho</p>
+        <p class="footer-empresa">CEO de GrupoITECH</p>
+      </div>
     </footer>
+
+    <script src="script.js" defer></script>
   </body>
 </html>
