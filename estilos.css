@@ -702,6 +702,39 @@ strong {
 }
 
 /* ==========================================
+   ICONOS DE TARJETAS
+   ========================================== */
+
+.icono-tarjeta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  margin-bottom: var(--espaciado-xl);
+  border-radius: var(--radio-lg);
+  background: rgba(67, 97, 238, 0.16);
+  color: #cbd5e1;
+  transition: background-color var(--transicion-normal), color var(--transicion-normal);
+}
+
+.icono-tarjeta svg {
+  width: 24px;
+  height: 24px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.75;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.habilidad-card:hover .icono-tarjeta,
+.servicio-card:hover .icono-tarjeta {
+  background: var(--color-acento);
+  color: white;
+}
+
+/* ==========================================
    GRID DE SERVICIOS
    ========================================== */
 
